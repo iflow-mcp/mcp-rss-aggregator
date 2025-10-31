@@ -1,5 +1,8 @@
 {
-  "name": "mcp-rss-aggregator",
+  "name": "@iflow-mcp/mcp-rss-aggregator",
+  "bin": {
+    "mcp-rss-aggregator": "build/index.js"
+  },
   "version": "0.1.0",
   "description": "Model Context Protocol Server for aggregating RSS feeds in Claude Desktop",
   "main": "build/index.js",
